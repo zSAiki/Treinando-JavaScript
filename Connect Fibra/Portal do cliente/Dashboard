@@ -1,0 +1,153 @@
+No próximo passo vamos:
+
+Definir o que aparece no dashboard
+
+Organizar cards
+
+Decidir prioridade de informação
+
+Pensar em UX (o que o cliente vê em 5 segundos)
+🧭 DASHBOARD DO CLIENTE
+Perfil: Pequeno Provedor com Classe
+🎯 Objetivo do Dashboard
+
+Em 5 segundos, o cliente precisa saber:
+
+Minha internet está funcionando?
+
+Minha conta está em dia?
+
+Onde resolvo algo rápido?
+
+Nada além disso.
+
+🧱 Estrutura do Dashboard (recomendada)
+🟦 TOPO (Header)
+
+Logo do provedor
+
+Nome do cliente
+
+Botão “Sair”
+
+Discreto, sem poluição visual.
+
+🟩 CARD 1 — Status da Internet (PRIORIDADE MÁXIMA)
+
+📡 Status da Conexão
+
+Conteúdo:
+
+Status:
+🟢 Conectado | 🔴 Offline
+
+Última verificação: “há X minutos”
+
+Aviso simples se houver manutenção
+
+📌 Regra:
+
+Nada técnico. Cliente comum não quer saber de dBm.
+
+🟨 CARD 2 — Situação Financeira
+
+💳 Fatura
+
+Status:
+
+Paga
+
+Em aberto
+
+Vencida
+
+Valor
+
+Vencimento
+
+Botão:
+
+“Ver boleto” / “Gerar 2ª via”
+
+📌 Esse card evita 80% dos atendimentos no WhatsApp.
+
+🟦 CARD 3 — Plano Contratado
+
+📦 Meu Plano
+
+Nome do plano
+
+Velocidade contratada
+
+Tipo: Fibra Óptica
+
+Simples, sem marketing.
+
+🟪 CARD 4 — Wi-Fi
+
+📶 Minha Rede Wi-Fi
+
+Nome da rede
+
+Senha
+
+Roteador
+
+Ação:
+
+“Solicitar alteração”
+
+📌 Não deixe alterar direto no início → controle da empresa.
+
+🟧 CARD 5 — Atalhos Rápidos
+
+⚡ Acesso Rápido
+
+Botões:
+
+Financeiro
+
+Suporte
+
+Dados cadastrais
+
+Contrato
+
+Esses botões reduzem navegação desnecessária.
+
+🟥 CARD 6 — Avisos Importantes (opcional)
+
+🔔 Avisos
+
+Manutenção programada
+
+Avisos de vencimento
+
+Comunicados gerais
+
+Só aparece se houver aviso.
+
+📐 Layout (sensação “com classe”)
+
+Poucas cores
+
+Muito espaço em branco
+
+Ícones simples
+
+Texto curto
+
+Mobile first
+
+📌 Pense:
+
+“Banco digital” e não “site antigo de provedor”.
+
+🧠 O que NÃO colocar no Dashboard
+
+🚫 Histórico completo
+🚫 Gráficos complexos
+🚫 Dados técnicos
+🚫 Muitos textos
+
+Tudo isso fica nas páginas internas.
